@@ -1,0 +1,2402 @@
+[
+  {
+    "nik": "6171011205880001",
+    "nama_lengkap": "BUDI SANTOSO",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1988-05-12",
+    "jenis_kelamin": "L",
+    "nama_ibu": "SITI AMINAH"
+  },
+  {
+    "nik": "6172011806900002",
+    "nama_lengkap": "SITI RAHMAWATI",
+    "tempat_lahir": "KUBU RAYA",
+    "tanggal_lahir": "1990-06-18",
+    "jenis_kelamin": "P",
+    "nama_ibu": "NURHAYATI"
+  },
+  {
+    "nik": "6172021508880003",
+    "nama_lengkap": "ANDI PRATAMA",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "1988-08-15",
+    "jenis_kelamin": "L",
+    "nama_ibu": "RATNA SARI"
+  },
+  {
+    "nik": "6105012203910004",
+    "nama_lengkap": "DEWI LESTARI",
+    "tempat_lahir": "SINTANG",
+    "tanggal_lahir": "1991-03-22",
+    "jenis_kelamin": "P",
+    "nama_ibu": "SUMARNI"
+  },
+  {
+    "nik": "6104011009890005",
+    "nama_lengkap": "RUDI HARTONO",
+    "tempat_lahir": "KETAPANG",
+    "tanggal_lahir": "1989-09-10",
+    "jenis_kelamin": "L",
+    "nama_ibu": "AMINAH"
+  },
+  {
+    "nik": "6171011205950001",
+    "nama_lengkap": "HENDRA SAPUTRA",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1995-05-12",
+    "jenis_kelamin": "L",
+    "nama_ibu": "SITI AMINAH"
+  },
+  {
+    "nik": "6104012011920002",
+    "nama_lengkap": "RINA WATI",
+    "tempat_lahir": "KETAPANG",
+    "tanggal_lahir": "1992-11-20",
+    "jenis_kelamin": "P",
+    "nama_ibu": "MARIA ULFA"
+  },
+  {
+    "nik": "6104012011920004",
+    "nama_lengkap": "SANTOSO",
+    "tempat_lahir": "KETAPANG",
+    "tanggal_lahir": "1992-11-20",
+    "jenis_kelamin": "L",
+    "nama_ibu": "MARIA ULFA"
+  },
+  {
+    "nik": "6104012011920005",
+    "nama_lengkap": "ENZO",
+    "tempat_lahir": "KETAPANG",
+    "tanggal_lahir": "1992-11-20",
+    "jenis_kelamin": "L",
+    "nama_ibu": "MARIA"
+  },
+  {
+    "nik": "6101010203870010",
+    "nama_lengkap": "GALUH MARDHIYAH",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1987-03-02",
+    "jenis_kelamin": "L",
+    "nama_ibu": "SATYA JAILANI"
+  },
+  {
+    "nik": "6107012601000011",
+    "nama_lengkap": "UMAR RAHIMAH",
+    "tempat_lahir": "BENGKAYANG",
+    "tanggal_lahir": "2000-01-26",
+    "jenis_kelamin": "L",
+    "nama_ibu": "LILI PERTIWI"
+  },
+  {
+    "nik": "6107014411960012",
+    "nama_lengkap": "PRAYOGA LESTARI",
+    "tempat_lahir": "BENGKAYANG",
+    "tanggal_lahir": "1996-11-04",
+    "jenis_kelamin": "P",
+    "nama_ibu": "KLANGGENG FARIDA"
+  },
+  {
+    "nik": "6112012606820013",
+    "nama_lengkap": "LUWES HUTAPEA",
+    "tempat_lahir": "KUBU RAYA",
+    "tanggal_lahir": "1982-06-26",
+    "jenis_kelamin": "L",
+    "nama_ibu": "EDWARD JANUAR"
+  },
+  {
+    "nik": "6103011004980014",
+    "nama_lengkap": "AJENG LESTARI",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "1998-04-10",
+    "jenis_kelamin": "L",
+    "nama_ibu": "GALAR PRANOWO"
+  },
+  {
+    "nik": "6112012811880015",
+    "nama_lengkap": "KAMARIA TAMBA",
+    "tempat_lahir": "KUBU RAYA",
+    "tanggal_lahir": "1988-11-28",
+    "jenis_kelamin": "L",
+    "nama_ibu": "PANCA MULYANI"
+  },
+  {
+    "nik": "6101016309960016",
+    "nama_lengkap": "JASMIN IRAWAN",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1996-09-23",
+    "jenis_kelamin": "P",
+    "nama_ibu": "T. EDWARD HARYANTI"
+  },
+  {
+    "nik": "6101010207920017",
+    "nama_lengkap": "TAUFIK YULIARTI",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1992-07-02",
+    "jenis_kelamin": "L",
+    "nama_ibu": "TINA PERMATA"
+  },
+  {
+    "nik": "6103012908990018",
+    "nama_lengkap": "SAMSUL UWAIS",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "1999-08-29",
+    "jenis_kelamin": "L",
+    "nama_ibu": "MALIKA ANGGRAINI"
+  },
+  {
+    "nik": "6106016107800019",
+    "nama_lengkap": "HERU PADMASARI",
+    "tempat_lahir": "PUTUSSIBAU",
+    "tanggal_lahir": "1980-07-21",
+    "jenis_kelamin": "P",
+    "nama_ibu": "DRG. TASWIR LATUPONO"
+  },
+  {
+    "nik": "6105015201820020",
+    "nama_lengkap": "OPHELIA RAHIMAH",
+    "tempat_lahir": "SINTANG",
+    "tanggal_lahir": "1982-01-12",
+    "jenis_kelamin": "P",
+    "nama_ibu": "LALA NOVITASARI"
+  },
+  {
+    "nik": "6171025406990021",
+    "nama_lengkap": "ZULFA ANDRIANI",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1999-06-14",
+    "jenis_kelamin": "P",
+    "nama_ibu": "OLIVA MARYATI"
+  },
+  {
+    "nik": "6101014512880022",
+    "nama_lengkap": "DT. KAMAL PRASETYO",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1988-12-05",
+    "jenis_kelamin": "P",
+    "nama_ibu": "CUT TIARA NURDIYANTI"
+  },
+  {
+    "nik": "6101014407910023",
+    "nama_lengkap": "SARAH ARYANI",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1991-07-04",
+    "jenis_kelamin": "P",
+    "nama_ibu": "JAYA PRADANA"
+  },
+  {
+    "nik": "6171030503970024",
+    "nama_lengkap": "PUTI SARI HASANAH",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1997-03-05",
+    "jenis_kelamin": "L",
+    "nama_ibu": "PUJI RAMADAN"
+  },
+  {
+    "nik": "6107010202960025",
+    "nama_lengkap": "SALSABILA SAMOSIR",
+    "tempat_lahir": "BENGKAYANG",
+    "tanggal_lahir": "1996-02-02",
+    "jenis_kelamin": "L",
+    "nama_ibu": "KMARSUDI MARDHIYAH"
+  },
+  {
+    "nik": "6171044111990026",
+    "nama_lengkap": "NATALIA WACANA",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1999-11-01",
+    "jenis_kelamin": "P",
+    "nama_ibu": "EMIL SANTOSO"
+  },
+  {
+    "nik": "6104015402950027",
+    "nama_lengkap": "ANGGABAYA MARYADI",
+    "tempat_lahir": "KETAPANG",
+    "tanggal_lahir": "1995-02-14",
+    "jenis_kelamin": "P",
+    "nama_ibu": "TEGUH RIYANTI"
+  },
+  {
+    "nik": "6105016107920028",
+    "nama_lengkap": "WIRA LESTARI",
+    "tempat_lahir": "SINTANG",
+    "tanggal_lahir": "1992-07-21",
+    "jenis_kelamin": "P",
+    "nama_ibu": "ELON LAKSITA"
+  },
+  {
+    "nik": "6105015901980029",
+    "nama_lengkap": "ONI MANDASARI",
+    "tempat_lahir": "SINTANG",
+    "tanggal_lahir": "1998-01-19",
+    "jenis_kelamin": "P",
+    "nama_ibu": "KALIM WIJAYANTI"
+  },
+  {
+    "nik": "6171015603800030",
+    "nama_lengkap": "TGK. JAMALIA HARYANTI",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1980-03-16",
+    "jenis_kelamin": "P",
+    "nama_ibu": "SHAKILA MULYANI"
+  },
+  {
+    "nik": "6101014801980031",
+    "nama_lengkap": "MILA NAJMUDIN",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1998-01-08",
+    "jenis_kelamin": "P",
+    "nama_ibu": "ZAENAB KUSWANDARI"
+  },
+  {
+    "nik": "6106013110850032",
+    "nama_lengkap": "MARTAKA SANTOSO",
+    "tempat_lahir": "PUTUSSIBAU",
+    "tanggal_lahir": "1985-10-31",
+    "jenis_kelamin": "L",
+    "nama_ibu": "KARTIKA KUSWOYO"
+  },
+  {
+    "nik": "6105015302980033",
+    "nama_lengkap": "PANGERAN ZULKARNAIN",
+    "tempat_lahir": "SINTANG",
+    "tanggal_lahir": "1998-02-13",
+    "jenis_kelamin": "P",
+    "nama_ibu": "IHSAN BUDIMAN"
+  },
+  {
+    "nik": "6104014702870034",
+    "nama_lengkap": "ABYASA HARTATI",
+    "tempat_lahir": "KETAPANG",
+    "tanggal_lahir": "1987-02-07",
+    "jenis_kelamin": "P",
+    "nama_ibu": "ZALINDRA HUTASOIT"
+  },
+  {
+    "nik": "6106015806950035",
+    "nama_lengkap": "R.A. HILDA LAZUARDI",
+    "tempat_lahir": "PUTUSSIBAU",
+    "tanggal_lahir": "1995-06-18",
+    "jenis_kelamin": "P",
+    "nama_ibu": "CUT UMI PALASTRI"
+  },
+  {
+    "nik": "6171036702900036",
+    "nama_lengkap": "SALSABILA USADA",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1990-02-27",
+    "jenis_kelamin": "P",
+    "nama_ibu": "EVA ARDIANTO"
+  },
+  {
+    "nik": "6112011807940037",
+    "nama_lengkap": "SALWA PADMASARI",
+    "tempat_lahir": "KUBU RAYA",
+    "tanggal_lahir": "1994-07-18",
+    "jenis_kelamin": "L",
+    "nama_ibu": "SHAKILA MANSUR"
+  },
+  {
+    "nik": "6106011305840038",
+    "nama_lengkap": "SUTAN JASMANI RAHMAWATI",
+    "tempat_lahir": "PUTUSSIBAU",
+    "tanggal_lahir": "1984-05-13",
+    "jenis_kelamin": "L",
+    "nama_ibu": "YUSUF RAHIMAH"
+  },
+  {
+    "nik": "6171016107000039",
+    "nama_lengkap": "OPHELIA SIREGAR",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "2000-07-21",
+    "jenis_kelamin": "P",
+    "nama_ibu": "SALSABILA MANULLANG"
+  },
+  {
+    "nik": "6171040709930040",
+    "nama_lengkap": "PURWANTO RAHMAWATI",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1993-09-07",
+    "jenis_kelamin": "L",
+    "nama_ibu": "OPHELIA ZULKARNAIN"
+  },
+  {
+    "nik": "6101011111960041",
+    "nama_lengkap": "YANI MARYADI",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1996-11-11",
+    "jenis_kelamin": "L",
+    "nama_ibu": "KDALIMAN WALUYO"
+  },
+  {
+    "nik": "6172021202800042",
+    "nama_lengkap": "YUSUF KURNIAWAN",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "1980-02-12",
+    "jenis_kelamin": "L",
+    "nama_ibu": "BELINDA HABIBI"
+  },
+  {
+    "nik": "6106016106950043",
+    "nama_lengkap": "SEPTI THAMRIN",
+    "tempat_lahir": "PUTUSSIBAU",
+    "tanggal_lahir": "1995-06-21",
+    "jenis_kelamin": "P",
+    "nama_ibu": "KAJEN KUSMAWATI"
+  },
+  {
+    "nik": "6107011008900044",
+    "nama_lengkap": "SABRINA SIHOMBING",
+    "tempat_lahir": "BENGKAYANG",
+    "tanggal_lahir": "1990-08-10",
+    "jenis_kelamin": "L",
+    "nama_ibu": "JANE MAHESWARA"
+  },
+  {
+    "nik": "6105016211810045",
+    "nama_lengkap": "NADIA PERTIWI",
+    "tempat_lahir": "SINTANG",
+    "tanggal_lahir": "1981-11-22",
+    "jenis_kelamin": "P",
+    "nama_ibu": "R. EVA RAHAYU"
+  },
+  {
+    "nik": "6105016205910046",
+    "nama_lengkap": "SUTAN IBRAHIM OKTAVIANI",
+    "tempat_lahir": "SINTANG",
+    "tanggal_lahir": "1991-05-22",
+    "jenis_kelamin": "P",
+    "nama_ibu": "MICHELLE RAHIMAH"
+  },
+  {
+    "nik": "6171010706880047",
+    "nama_lengkap": "MUSTIKA HIDAYAT",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1988-06-07",
+    "jenis_kelamin": "L",
+    "nama_ibu": "ANOM NAPITUPULU"
+  },
+  {
+    "nik": "6172022402810048",
+    "nama_lengkap": "VIMAN NATSIR",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "1981-02-24",
+    "jenis_kelamin": "L",
+    "nama_ibu": "KENARI HARDIANSYAH"
+  },
+  {
+    "nik": "6104011306910049",
+    "nama_lengkap": "FITRIANI LAKSMIWATI",
+    "tempat_lahir": "KETAPANG",
+    "tanggal_lahir": "1991-06-13",
+    "jenis_kelamin": "L",
+    "nama_ibu": "MARIADI NURAINI"
+  },
+  {
+    "nik": "6171026404870050",
+    "nama_lengkap": "PANJI MARYATI",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1987-04-24",
+    "jenis_kelamin": "P",
+    "nama_ibu": "CARAKA WIJAYANTI"
+  },
+  {
+    "nik": "6107011406830051",
+    "nama_lengkap": "R. KAYLA SAPUTRA",
+    "tempat_lahir": "BENGKAYANG",
+    "tanggal_lahir": "1983-06-14",
+    "jenis_kelamin": "L",
+    "nama_ibu": "TASWIR HUTAPEA"
+  },
+  {
+    "nik": "6107015604900052",
+    "nama_lengkap": "INA NASHIRUDDIN",
+    "tempat_lahir": "BENGKAYANG",
+    "tanggal_lahir": "1990-04-16",
+    "jenis_kelamin": "P",
+    "nama_ibu": "ELLIS SAPTONO"
+  },
+  {
+    "nik": "6171044610800053",
+    "nama_lengkap": "NAJWA AGUSTINA",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1980-10-06",
+    "jenis_kelamin": "P",
+    "nama_ibu": "NADIA NUGROHO"
+  },
+  {
+    "nik": "6101011607940054",
+    "nama_lengkap": "PADMA LAKSMIWATI",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1994-07-16",
+    "jenis_kelamin": "L",
+    "nama_ibu": "DEVI NOVITASARI"
+  },
+  {
+    "nik": "6103016106990055",
+    "nama_lengkap": "RADEN SAEFULLAH",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "1999-06-21",
+    "jenis_kelamin": "P",
+    "nama_ibu": "R.A. GINA ARDIANTO"
+  },
+  {
+    "nik": "6101012506940056",
+    "nama_lengkap": "SEPTI SITOMPUL",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1994-06-25",
+    "jenis_kelamin": "L",
+    "nama_ibu": "PUJI WINARSIH"
+  },
+  {
+    "nik": "6103010608830057",
+    "nama_lengkap": "YONO DONGORAN",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "1983-08-06",
+    "jenis_kelamin": "L",
+    "nama_ibu": "ZULFA MANULLANG"
+  },
+  {
+    "nik": "6101015607890058",
+    "nama_lengkap": "PUTRI PERTIWI",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1989-07-16",
+    "jenis_kelamin": "P",
+    "nama_ibu": "DARIJAN KUSUMO"
+  },
+  {
+    "nik": "6171034211860059",
+    "nama_lengkap": "INDAH PUSPITA",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1986-11-02",
+    "jenis_kelamin": "P",
+    "nama_ibu": "GABRIELLA PURNAWATI"
+  },
+  {
+    "nik": "6105016802910060",
+    "nama_lengkap": "TGK. SALSABILA PUSPITA",
+    "tempat_lahir": "SINTANG",
+    "tanggal_lahir": "1991-02-28",
+    "jenis_kelamin": "P",
+    "nama_ibu": "BAKTIANTO SAPTONO"
+  },
+  {
+    "nik": "6104016508910061",
+    "nama_lengkap": "XANANA FUJIATI",
+    "tempat_lahir": "KETAPANG",
+    "tanggal_lahir": "1991-08-25",
+    "jenis_kelamin": "P",
+    "nama_ibu": "BALAMANTRI HALIM"
+  },
+  {
+    "nik": "6171026104980062",
+    "nama_lengkap": "TGK. NAJAM NASHIRUDDIN",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1998-04-21",
+    "jenis_kelamin": "P",
+    "nama_ibu": "TGK. ENTENG RAHMAWATI"
+  },
+  {
+    "nik": "6171022205010063",
+    "nama_lengkap": "PUTI ICHA SIHOTANG",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "2001-05-22",
+    "jenis_kelamin": "L",
+    "nama_ibu": "HAMIMA HARYANTO"
+  },
+  {
+    "nik": "6103016303920064",
+    "nama_lengkap": "HENDRA RAJASA",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "1992-03-23",
+    "jenis_kelamin": "P",
+    "nama_ibu": "AMALIA HAKIM"
+  },
+  {
+    "nik": "6171036612980065",
+    "nama_lengkap": "DARYANI DAMANIK",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1998-12-26",
+    "jenis_kelamin": "P",
+    "nama_ibu": "DEWI KUSWOYO"
+  },
+  {
+    "nik": "6107011706820066",
+    "nama_lengkap": "KANDA PERMATA",
+    "tempat_lahir": "BENGKAYANG",
+    "tanggal_lahir": "1982-06-17",
+    "jenis_kelamin": "L",
+    "nama_ibu": "VICTORIA HASANAH"
+  },
+  {
+    "nik": "6112011210920067",
+    "nama_lengkap": "SAFINA SUSANTI",
+    "tempat_lahir": "KUBU RAYA",
+    "tanggal_lahir": "1992-10-12",
+    "jenis_kelamin": "L",
+    "nama_ibu": "WAHYU WASKITA"
+  },
+  {
+    "nik": "6112011104820068",
+    "nama_lengkap": "RACHEL PRATAMA",
+    "tempat_lahir": "KUBU RAYA",
+    "tanggal_lahir": "1982-04-11",
+    "jenis_kelamin": "L",
+    "nama_ibu": "MARIA WASTUTI"
+  },
+  {
+    "nik": "6103011805820069",
+    "nama_lengkap": "MAHFUD WAHYUDIN",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "1982-05-18",
+    "jenis_kelamin": "L",
+    "nama_ibu": "SABRINA RAMADAN"
+  },
+  {
+    "nik": "6103012706940070",
+    "nama_lengkap": "YULIANA TAMBA",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "1994-06-27",
+    "jenis_kelamin": "L",
+    "nama_ibu": "OMAN FUJIATI"
+  },
+  {
+    "nik": "6171025003930071",
+    "nama_lengkap": "EKO SITOMPUL",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1993-03-10",
+    "jenis_kelamin": "P",
+    "nama_ibu": "TITI MAHESWARA"
+  },
+  {
+    "nik": "6112010611850072",
+    "nama_lengkap": "VIVI AGUSTINA",
+    "tempat_lahir": "KUBU RAYA",
+    "tanggal_lahir": "1985-11-06",
+    "jenis_kelamin": "L",
+    "nama_ibu": "RESTU DAMANIK"
+  },
+  {
+    "nik": "6171015804890073",
+    "nama_lengkap": "TGK. DALIMIN PURWANTI",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1989-04-18",
+    "jenis_kelamin": "P",
+    "nama_ibu": "NAJAM KUSUMO"
+  },
+  {
+    "nik": "6171021312860074",
+    "nama_lengkap": "LASMANTO MAHESWARA",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1986-12-13",
+    "jenis_kelamin": "L",
+    "nama_ibu": "ARIS MAHENDRA"
+  },
+  {
+    "nik": "6104016401870075",
+    "nama_lengkap": "TGK. LEMBAH YULIARTI",
+    "tempat_lahir": "KETAPANG",
+    "tanggal_lahir": "1987-01-24",
+    "jenis_kelamin": "P",
+    "nama_ibu": "GADA DABUKKE"
+  },
+  {
+    "nik": "6105012709000076",
+    "nama_lengkap": "R. KANI AGUSTINA",
+    "tempat_lahir": "SINTANG",
+    "tanggal_lahir": "2000-09-27",
+    "jenis_kelamin": "L",
+    "nama_ibu": "KEISHA PERMADI"
+  },
+  {
+    "nik": "6103016207890077",
+    "nama_lengkap": "MUJUR PRASETYA",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "1989-07-22",
+    "jenis_kelamin": "P",
+    "nama_ibu": "KEMBA DABUKKE"
+  },
+  {
+    "nik": "6112016209880078",
+    "nama_lengkap": "NASIM NAMAGA",
+    "tempat_lahir": "KUBU RAYA",
+    "tanggal_lahir": "1988-09-22",
+    "jenis_kelamin": "P",
+    "nama_ibu": "HAMIMA MAULANA"
+  },
+  {
+    "nik": "6106012906960079",
+    "nama_lengkap": "AJIMIN BUDIYANTO",
+    "tempat_lahir": "PUTUSSIBAU",
+    "tanggal_lahir": "1996-06-29",
+    "jenis_kelamin": "L",
+    "nama_ibu": "PUPUT KUSWANDARI"
+  },
+  {
+    "nik": "6172024508950080",
+    "nama_lengkap": "HANI SIHOTANG",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "1995-08-05",
+    "jenis_kelamin": "P",
+    "nama_ibu": "WARSA UTAMI"
+  },
+  {
+    "nik": "6105016203970081",
+    "nama_lengkap": "PUTI ZALINDRA NUGROHO",
+    "tempat_lahir": "SINTANG",
+    "tanggal_lahir": "1997-03-22",
+    "jenis_kelamin": "P",
+    "nama_ibu": "DT. MARTAKA MULYANI"
+  },
+  {
+    "nik": "6101014506840082",
+    "nama_lengkap": "TGK. JASMIN USADA",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1984-06-05",
+    "jenis_kelamin": "P",
+    "nama_ibu": "GALIONO HAKIM"
+  },
+  {
+    "nik": "6171021811930083",
+    "nama_lengkap": "DIMAZ HALIMAH",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1993-11-18",
+    "jenis_kelamin": "L",
+    "nama_ibu": "MUSTIKA MELANI"
+  },
+  {
+    "nik": "6103016205930084",
+    "nama_lengkap": "R. ULI WACANA",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "1993-05-22",
+    "jenis_kelamin": "P",
+    "nama_ibu": "SUTAN KANDA SAEFULLAH"
+  },
+  {
+    "nik": "6107011107890085",
+    "nama_lengkap": "R.A. KASIYAH TAMBA",
+    "tempat_lahir": "BENGKAYANG",
+    "tanggal_lahir": "1989-07-11",
+    "jenis_kelamin": "L",
+    "nama_ibu": "JAGAPATI PUDJIASTUTI"
+  },
+  {
+    "nik": "6171045606880086",
+    "nama_lengkap": "LAKSANA SARAGIH",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1988-06-16",
+    "jenis_kelamin": "P",
+    "nama_ibu": "LUTFAN ZULKARNAIN"
+  },
+  {
+    "nik": "6101011102840087",
+    "nama_lengkap": "JAYENG ARDIANTO",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1984-02-11",
+    "jenis_kelamin": "L",
+    "nama_ibu": "YULIA NURDIYANTI"
+  },
+  {
+    "nik": "6112015012990088",
+    "nama_lengkap": "LAILA FIRGANTORO",
+    "tempat_lahir": "KUBU RAYA",
+    "tanggal_lahir": "1999-12-10",
+    "jenis_kelamin": "P",
+    "nama_ibu": "EJA WAHYUDIN"
+  },
+  {
+    "nik": "6112011505800089",
+    "nama_lengkap": "EMAN MANDALA",
+    "tempat_lahir": "KUBU RAYA",
+    "tanggal_lahir": "1980-05-15",
+    "jenis_kelamin": "L",
+    "nama_ibu": "ULYA JANUAR"
+  },
+  {
+    "nik": "6172027006010090",
+    "nama_lengkap": "SUTAN SOLEH PADMASARI",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "2001-06-30",
+    "jenis_kelamin": "P",
+    "nama_ibu": "QUEEN GUNAWAN"
+  },
+  {
+    "nik": "6171033010980091",
+    "nama_lengkap": "KEZIA NASYIAH",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1998-10-30",
+    "jenis_kelamin": "L",
+    "nama_ibu": "KMARGANA WIJAYANTI"
+  },
+  {
+    "nik": "6103016308870092",
+    "nama_lengkap": "KACUNG JAILANI",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "1987-08-23",
+    "jenis_kelamin": "P",
+    "nama_ibu": "CAKET WIBISONO"
+  },
+  {
+    "nik": "6171010310940093",
+    "nama_lengkap": "PIA RAJATA",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1994-10-03",
+    "jenis_kelamin": "L",
+    "nama_ibu": "AZALEA RAHAYU"
+  },
+  {
+    "nik": "6171046204810094",
+    "nama_lengkap": "PANDU NAINGGOLAN",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1981-04-22",
+    "jenis_kelamin": "P",
+    "nama_ibu": "IDA NAMAGA"
+  },
+  {
+    "nik": "6172025111950095",
+    "nama_lengkap": "KANI MANSUR",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "1995-11-11",
+    "jenis_kelamin": "P",
+    "nama_ibu": "FITRIANI USAMAH"
+  },
+  {
+    "nik": "6171045609870096",
+    "nama_lengkap": "SLAMET SUDIATI",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1987-09-16",
+    "jenis_kelamin": "P",
+    "nama_ibu": "JATMIKO ANGGRAINI"
+  },
+  {
+    "nik": "6104016204920097",
+    "nama_lengkap": "KUMAY NASYIAH",
+    "tempat_lahir": "KETAPANG",
+    "tanggal_lahir": "1992-04-22",
+    "jenis_kelamin": "P",
+    "nama_ibu": "PADMA DABUKKE"
+  },
+  {
+    "nik": "6171035903840098",
+    "nama_lengkap": "PUPUT MAULANA",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1984-03-19",
+    "jenis_kelamin": "P",
+    "nama_ibu": "ALAMBANA LATUPONO"
+  },
+  {
+    "nik": "6171015701000099",
+    "nama_lengkap": "TEGUH YUNIAR",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "2000-01-17",
+    "jenis_kelamin": "P",
+    "nama_ibu": "DT. SAIFUL WAHYUDIN"
+  },
+  {
+    "nik": "6171014211970100",
+    "nama_lengkap": "ILSA PRATAMA",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1997-11-02",
+    "jenis_kelamin": "P",
+    "nama_ibu": "R.M. LIMAN SURYATMI"
+  },
+  {
+    "nik": "6101016109810101",
+    "nama_lengkap": "BUDI KURNIAWAN",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1981-09-21",
+    "jenis_kelamin": "P",
+    "nama_ibu": "NOVA KURNIAWAN"
+  },
+  {
+    "nik": "6106015103710102",
+    "nama_lengkap": "PUTI KEZIA SAPTONO",
+    "tempat_lahir": "PUTUSSIBAU",
+    "tanggal_lahir": "1971-03-11",
+    "jenis_kelamin": "P",
+    "nama_ibu": "SEPTI LAZUARDI"
+  },
+  {
+    "nik": "6171011307050103",
+    "nama_lengkap": "NABILA MANDASARI",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "2005-07-13",
+    "jenis_kelamin": "L",
+    "nama_ibu": "KALA MARYATI"
+  },
+  {
+    "nik": "6106011402030104",
+    "nama_lengkap": "RADIT TAMBA",
+    "tempat_lahir": "PUTUSSIBAU",
+    "tanggal_lahir": "2003-02-14",
+    "jenis_kelamin": "L",
+    "nama_ibu": "RAHMAN HASANAH"
+  },
+  {
+    "nik": "6171014809900105",
+    "nama_lengkap": "CHELSEA HIDAYAT",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1990-09-08",
+    "jenis_kelamin": "P",
+    "nama_ibu": "R. RESPATI LAILASARI"
+  },
+  {
+    "nik": "6101016701820106",
+    "nama_lengkap": "UMI WIJAYANTI",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1982-01-27",
+    "jenis_kelamin": "P",
+    "nama_ibu": "CAWISADI SIMBOLON"
+  },
+  {
+    "nik": "6171022810870107",
+    "nama_lengkap": "OPHELIA PURWANTI",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1987-10-28",
+    "jenis_kelamin": "L",
+    "nama_ibu": "JANET WAHYUNI"
+  },
+  {
+    "nik": "6106011405710108",
+    "nama_lengkap": "LATIKA SIHOTANG",
+    "tempat_lahir": "PUTUSSIBAU",
+    "tanggal_lahir": "1971-05-14",
+    "jenis_kelamin": "L",
+    "nama_ibu": "REKSA HARIYAH"
+  },
+  {
+    "nik": "6101015912790109",
+    "nama_lengkap": "SAKTI TAMPUBOLON",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1979-12-19",
+    "jenis_kelamin": "P",
+    "nama_ibu": "KGARA WASITA"
+  },
+  {
+    "nik": "6171014412780110",
+    "nama_lengkap": "GABRIELLA MANGUNSONG",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1978-12-04",
+    "jenis_kelamin": "P",
+    "nama_ibu": "ULI PURNAWATI"
+  },
+  {
+    "nik": "6112011104720111",
+    "nama_lengkap": "OMAN MAHENDRA",
+    "tempat_lahir": "KUBU RAYA",
+    "tanggal_lahir": "1972-04-11",
+    "jenis_kelamin": "L",
+    "nama_ibu": "JULIA LAZUARDI"
+  },
+  {
+    "nik": "6112015104890112",
+    "nama_lengkap": "HASNA HANDAYANI",
+    "tempat_lahir": "KUBU RAYA",
+    "tanggal_lahir": "1989-04-11",
+    "jenis_kelamin": "P",
+    "nama_ibu": "DALIMA PALASTRI"
+  },
+  {
+    "nik": "6105014501710113",
+    "nama_lengkap": "EMBUH PRADIPTA",
+    "tempat_lahir": "SINTANG",
+    "tanggal_lahir": "1971-01-05",
+    "jenis_kelamin": "P",
+    "nama_ibu": "KANDA MAHESWARA"
+  },
+  {
+    "nik": "6103010507980114",
+    "nama_lengkap": "IDA PERMATA",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "1998-07-05",
+    "jenis_kelamin": "L",
+    "nama_ibu": "SISKA WACANA"
+  },
+  {
+    "nik": "6107010401030115",
+    "nama_lengkap": "AYU PUDJIASTUTI",
+    "tempat_lahir": "BENGKAYANG",
+    "tanggal_lahir": "2003-01-04",
+    "jenis_kelamin": "L",
+    "nama_ibu": "JULIA WULANDARI"
+  },
+  {
+    "nik": "6105015802070116",
+    "nama_lengkap": "CINTA WASTUTI",
+    "tempat_lahir": "SINTANG",
+    "tanggal_lahir": "2007-02-18",
+    "jenis_kelamin": "P",
+    "nama_ibu": "DRG. UPIK WASTUTI"
+  },
+  {
+    "nik": "6101014606010117",
+    "nama_lengkap": "SUTAN IRWAN THAMRIN",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "2001-06-06",
+    "jenis_kelamin": "P",
+    "nama_ibu": "GAMBLANG HALIM"
+  },
+  {
+    "nik": "6101012105970118",
+    "nama_lengkap": "ELLIS ANGGRIAWAN",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1997-05-21",
+    "jenis_kelamin": "L",
+    "nama_ibu": "DONO MUSTOFA"
+  },
+  {
+    "nik": "6172022101730119",
+    "nama_lengkap": "RATNA YUNIAR",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "1973-01-21",
+    "jenis_kelamin": "L",
+    "nama_ibu": "DRG. ZAHRA KUSMAWATI"
+  },
+  {
+    "nik": "6171010905720120",
+    "nama_lengkap": "JESSICA BUDIMAN",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1972-05-09",
+    "jenis_kelamin": "L",
+    "nama_ibu": "SUTAN MAKARA LAZUARDI"
+  },
+  {
+    "nik": "6103010702880121",
+    "nama_lengkap": "ANITA PRANOWO",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "1988-02-07",
+    "jenis_kelamin": "L",
+    "nama_ibu": "DRG. KAMIDIN SAEFULLAH"
+  },
+  {
+    "nik": "6172020710020122",
+    "nama_lengkap": "HAIRYANTO HUTAPEA",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "2002-10-07",
+    "jenis_kelamin": "L",
+    "nama_ibu": "FITRIANI NASYIAH"
+  },
+  {
+    "nik": "6112010507810123",
+    "nama_lengkap": "CHANDRA SITOMPUL",
+    "tempat_lahir": "KUBU RAYA",
+    "tanggal_lahir": "1981-07-05",
+    "jenis_kelamin": "L",
+    "nama_ibu": "WARDAYA HARIYAH"
+  },
+  {
+    "nik": "6171031411880124",
+    "nama_lengkap": "LULUH WULANDARI",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1988-11-14",
+    "jenis_kelamin": "L",
+    "nama_ibu": "NRIMA SARAGIH"
+  },
+  {
+    "nik": "6171020409700125",
+    "nama_lengkap": "KASIM AGUSTINA",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1970-09-04",
+    "jenis_kelamin": "L",
+    "nama_ibu": "PUTRI ZULAIKA"
+  },
+  {
+    "nik": "6171026709860126",
+    "nama_lengkap": "R.M. BALANGGA DABUKKE",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1986-09-27",
+    "jenis_kelamin": "P",
+    "nama_ibu": "LILI GUNAWAN"
+  },
+  {
+    "nik": "6112010602820127",
+    "nama_lengkap": "KUNTHARA MULYANI",
+    "tempat_lahir": "KUBU RAYA",
+    "tanggal_lahir": "1982-02-06",
+    "jenis_kelamin": "L",
+    "nama_ibu": "WARSA HALIMAH"
+  },
+  {
+    "nik": "6171025801940128",
+    "nama_lengkap": "MUJUR SIREGAR",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1994-01-18",
+    "jenis_kelamin": "P",
+    "nama_ibu": "JAMALIA SUDIATI"
+  },
+  {
+    "nik": "6104015304860129",
+    "nama_lengkap": "HAMIMA LESTARI",
+    "tempat_lahir": "KETAPANG",
+    "tanggal_lahir": "1986-04-13",
+    "jenis_kelamin": "P",
+    "nama_ibu": "ZALINDRA RAMADAN"
+  },
+  {
+    "nik": "6101010312890130",
+    "nama_lengkap": "MARGANA LESTARI",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1989-12-03",
+    "jenis_kelamin": "L",
+    "nama_ibu": "AJIMIN LAKSMIWATI"
+  },
+  {
+    "nik": "6172020403020131",
+    "nama_lengkap": "TGK. DONO HASTUTI",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "2002-03-04",
+    "jenis_kelamin": "L",
+    "nama_ibu": "IKA MULYANI"
+  },
+  {
+    "nik": "6107014203060132",
+    "nama_lengkap": "DRG. ILSA PRATAMA",
+    "tempat_lahir": "BENGKAYANG",
+    "tanggal_lahir": "2006-03-02",
+    "jenis_kelamin": "P",
+    "nama_ibu": "RAHMAN ZULKARNAIN"
+  },
+  {
+    "nik": "6171025409680133",
+    "nama_lengkap": "PUTI TARI YULIARTI",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1968-09-14",
+    "jenis_kelamin": "P",
+    "nama_ibu": "KASIRAN SALAHUDIN"
+  },
+  {
+    "nik": "6104010704010134",
+    "nama_lengkap": "PUTI ZULAIKHA MELANI",
+    "tempat_lahir": "KETAPANG",
+    "tanggal_lahir": "2001-04-07",
+    "jenis_kelamin": "L",
+    "nama_ibu": "GAMANI LESTARI"
+  },
+  {
+    "nik": "6103016511760135",
+    "nama_lengkap": "SALIMAH SIRAIT",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "1976-11-25",
+    "jenis_kelamin": "P",
+    "nama_ibu": "ELVINA HUTAGALUNG"
+  },
+  {
+    "nik": "6172022107720136",
+    "nama_lengkap": "KCAYADI RAJASA",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "1972-07-21",
+    "jenis_kelamin": "L",
+    "nama_ibu": "PUTRI WINARNO"
+  },
+  {
+    "nik": "6101015709870137",
+    "nama_lengkap": "R.A. ANA HARIYAH",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1987-09-17",
+    "jenis_kelamin": "P",
+    "nama_ibu": "DANU ARYANI"
+  },
+  {
+    "nik": "6106016406790138",
+    "nama_lengkap": "BUDI MULYANI",
+    "tempat_lahir": "PUTUSSIBAU",
+    "tanggal_lahir": "1979-06-24",
+    "jenis_kelamin": "P",
+    "nama_ibu": "PRIMA SAPUTRA"
+  },
+  {
+    "nik": "6172027001830139",
+    "nama_lengkap": "JINDRA MANSUR",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "1983-01-30",
+    "jenis_kelamin": "P",
+    "nama_ibu": "SAADAT SIMBOLON"
+  },
+  {
+    "nik": "6104012510730140",
+    "nama_lengkap": "HARTAKA NASYIDAH",
+    "tempat_lahir": "KETAPANG",
+    "tanggal_lahir": "1973-10-25",
+    "jenis_kelamin": "L",
+    "nama_ibu": "PUPUT NAINGGOLAN"
+  },
+  {
+    "nik": "6106012810030141",
+    "nama_lengkap": "TIARA MANGUNSONG",
+    "tempat_lahir": "PUTUSSIBAU",
+    "tanggal_lahir": "2003-10-28",
+    "jenis_kelamin": "L",
+    "nama_ibu": "DINDA MUSTOFA"
+  },
+  {
+    "nik": "6172025501990142",
+    "nama_lengkap": "RAMA WIDIASTUTI",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "1999-01-15",
+    "jenis_kelamin": "P",
+    "nama_ibu": "CUT INDAH SALAHUDIN"
+  },
+  {
+    "nik": "6107016204020143",
+    "nama_lengkap": "EMAS NAMAGA",
+    "tempat_lahir": "BENGKAYANG",
+    "tanggal_lahir": "2002-04-22",
+    "jenis_kelamin": "P",
+    "nama_ibu": "KANI MAHENDRA"
+  },
+  {
+    "nik": "6171036007740144",
+    "nama_lengkap": "CENGKIR HABIBI",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1974-07-20",
+    "jenis_kelamin": "P",
+    "nama_ibu": "R.M. MAMAN MANGUNSONG"
+  },
+  {
+    "nik": "6107014105980145",
+    "nama_lengkap": "LUTHFI LESTARI",
+    "tempat_lahir": "BENGKAYANG",
+    "tanggal_lahir": "1998-05-01",
+    "jenis_kelamin": "P",
+    "nama_ibu": "EJA PRASETYA"
+  },
+  {
+    "nik": "6112010705840146",
+    "nama_lengkap": "TGK. TIRTA NAMAGA",
+    "tempat_lahir": "KUBU RAYA",
+    "tanggal_lahir": "1984-05-07",
+    "jenis_kelamin": "L",
+    "nama_ibu": "JAKA ZULAIKA"
+  },
+  {
+    "nik": "6171026706020147",
+    "nama_lengkap": "LAILA MANGUNSONG",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "2002-06-27",
+    "jenis_kelamin": "P",
+    "nama_ibu": "NASAB MELANI"
+  },
+  {
+    "nik": "6104015412760148",
+    "nama_lengkap": "JARWI ARDIANTO",
+    "tempat_lahir": "KETAPANG",
+    "tanggal_lahir": "1976-12-14",
+    "jenis_kelamin": "P",
+    "nama_ibu": "BAKIONO THAMRIN"
+  },
+  {
+    "nik": "6101015007710149",
+    "nama_lengkap": "TGK. JULIA DABUKKE",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1971-07-10",
+    "jenis_kelamin": "P",
+    "nama_ibu": "JEFRI NAINGGOLAN"
+  },
+  {
+    "nik": "6172024607750150",
+    "nama_lengkap": "PUTI LINTANG WIJAYANTI",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "1975-07-06",
+    "jenis_kelamin": "P",
+    "nama_ibu": "RAFI NARPATI"
+  },
+  {
+    "nik": "6171020703900151",
+    "nama_lengkap": "DARMANTO WIJAYANTI",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1990-03-07",
+    "jenis_kelamin": "L",
+    "nama_ibu": "GABRIELLA WAHYUDIN"
+  },
+  {
+    "nik": "6107014203780152",
+    "nama_lengkap": "KAWACA ANGGRAINI",
+    "tempat_lahir": "BENGKAYANG",
+    "tanggal_lahir": "1978-03-02",
+    "jenis_kelamin": "P",
+    "nama_ibu": "LINTANG HARYANTI"
+  },
+  {
+    "nik": "6105016805930153",
+    "nama_lengkap": "FATHONAH SARAGIH",
+    "tempat_lahir": "SINTANG",
+    "tanggal_lahir": "1993-05-28",
+    "jenis_kelamin": "P",
+    "nama_ibu": "JAYA ISWAHYUDI"
+  },
+  {
+    "nik": "6101016212650154",
+    "nama_lengkap": "OKTA NAPITUPULU",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1965-12-22",
+    "jenis_kelamin": "P",
+    "nama_ibu": "PRABA HUTAPEA"
+  },
+  {
+    "nik": "6105016903950155",
+    "nama_lengkap": "TANIA WASTUTI",
+    "tempat_lahir": "SINTANG",
+    "tanggal_lahir": "1995-03-29",
+    "jenis_kelamin": "P",
+    "nama_ibu": "R. CALISTA NATSIR"
+  },
+  {
+    "nik": "6103014604690156",
+    "nama_lengkap": "MARAS ASTUTI",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "1969-04-06",
+    "jenis_kelamin": "P",
+    "nama_ibu": "UDA ARYANI"
+  },
+  {
+    "nik": "6103014310050157",
+    "nama_lengkap": "KUNCARA MAULANA",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "2005-10-03",
+    "jenis_kelamin": "P",
+    "nama_ibu": "UMAR USADA"
+  },
+  {
+    "nik": "6172021501840158",
+    "nama_lengkap": "ULYA UTAMA",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "1984-01-15",
+    "jenis_kelamin": "L",
+    "nama_ibu": "AJENG KUSWANDARI"
+  },
+  {
+    "nik": "6105015109670159",
+    "nama_lengkap": "DRG. TIRTA SAPUTRA",
+    "tempat_lahir": "SINTANG",
+    "tanggal_lahir": "1967-09-11",
+    "jenis_kelamin": "P",
+    "nama_ibu": "NOVA MANDALA"
+  },
+  {
+    "nik": "6112012206650160",
+    "nama_lengkap": "R.M. KURNIA PRASETYA",
+    "tempat_lahir": "KUBU RAYA",
+    "tanggal_lahir": "1965-06-22",
+    "jenis_kelamin": "L",
+    "nama_ibu": "KEISHA SUDIATI"
+  },
+  {
+    "nik": "6172025011700161",
+    "nama_lengkap": "LEGA HARDIANSYAH",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "1970-11-10",
+    "jenis_kelamin": "P",
+    "nama_ibu": "USYI RAJASA"
+  },
+  {
+    "nik": "6104015305020162",
+    "nama_lengkap": "BAHUWIRYA HARIYAH",
+    "tempat_lahir": "KETAPANG",
+    "tanggal_lahir": "2002-05-13",
+    "jenis_kelamin": "P",
+    "nama_ibu": "PUJI NOVITASARI"
+  },
+  {
+    "nik": "6171015303800163",
+    "nama_lengkap": "CINTHIA SAEFULLAH",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1980-03-13",
+    "jenis_kelamin": "P",
+    "nama_ibu": "BAJRAGIN RAHAYU"
+  },
+  {
+    "nik": "6171042112980164",
+    "nama_lengkap": "BAGIYA NURAINI",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1998-12-21",
+    "jenis_kelamin": "L",
+    "nama_ibu": "PADMI KURNIAWAN"
+  },
+  {
+    "nik": "6112012108940165",
+    "nama_lengkap": "WIRDA YULIARTI",
+    "tempat_lahir": "KUBU RAYA",
+    "tanggal_lahir": "1994-08-21",
+    "jenis_kelamin": "L",
+    "nama_ibu": "YOSEF HASANAH"
+  },
+  {
+    "nik": "6171045910650166",
+    "nama_lengkap": "PUPUT DAMANIK",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1965-10-19",
+    "jenis_kelamin": "P",
+    "nama_ibu": "USMAN SIMANJUNTAK"
+  },
+  {
+    "nik": "6112014602880167",
+    "nama_lengkap": "AKARSANA JAILANI",
+    "tempat_lahir": "KUBU RAYA",
+    "tanggal_lahir": "1988-02-06",
+    "jenis_kelamin": "P",
+    "nama_ibu": "CORNELIA NARPATI"
+  },
+  {
+    "nik": "6101015807680168",
+    "nama_lengkap": "T. AJIMAN GUNAWAN",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1968-07-18",
+    "jenis_kelamin": "P",
+    "nama_ibu": "BELINDA SUARTINI"
+  },
+  {
+    "nik": "6171010603890169",
+    "nama_lengkap": "OSKAR SITORUS",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1989-03-06",
+    "jenis_kelamin": "L",
+    "nama_ibu": "EVA SAMOSIR"
+  },
+  {
+    "nik": "6172022912710170",
+    "nama_lengkap": "GALUR HASTUTI",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "1971-12-29",
+    "jenis_kelamin": "L",
+    "nama_ibu": "HESTI WACANA"
+  },
+  {
+    "nik": "6104012204070171",
+    "nama_lengkap": "TGK. HARI GUNARTO",
+    "tempat_lahir": "KETAPANG",
+    "tanggal_lahir": "2007-04-22",
+    "jenis_kelamin": "L",
+    "nama_ibu": "HILDA RIYANTI"
+  },
+  {
+    "nik": "6103011003920172",
+    "nama_lengkap": "ISMAIL NAINGGOLAN",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "1992-03-10",
+    "jenis_kelamin": "L",
+    "nama_ibu": "R. LANJAR KUSMAWATI"
+  },
+  {
+    "nik": "6112012508960173",
+    "nama_lengkap": "NOVI NURAINI",
+    "tempat_lahir": "KUBU RAYA",
+    "tanggal_lahir": "1996-08-25",
+    "jenis_kelamin": "L",
+    "nama_ibu": "JAMIL PRATAMA"
+  },
+  {
+    "nik": "6105011806900174",
+    "nama_lengkap": "TITI FIRMANSYAH",
+    "tempat_lahir": "SINTANG",
+    "tanggal_lahir": "1990-06-18",
+    "jenis_kelamin": "L",
+    "nama_ibu": "DRG. PURWANTO MANDALA"
+  },
+  {
+    "nik": "6171010611690175",
+    "nama_lengkap": "HALIMA NURDIYANTI",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1969-11-06",
+    "jenis_kelamin": "L",
+    "nama_ibu": "HASNA ASTUTI"
+  },
+  {
+    "nik": "6105015502070176",
+    "nama_lengkap": "AISYAH THAMRIN",
+    "tempat_lahir": "SINTANG",
+    "tanggal_lahir": "2007-02-15",
+    "jenis_kelamin": "P",
+    "nama_ibu": "ELI NURAINI"
+  },
+  {
+    "nik": "6101012404730177",
+    "nama_lengkap": "YANI PRATAMA",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1973-04-24",
+    "jenis_kelamin": "L",
+    "nama_ibu": "PUTI PUSPA NARPATI"
+  },
+  {
+    "nik": "6104012904070178",
+    "nama_lengkap": "LATIKA KUSUMO",
+    "tempat_lahir": "KETAPANG",
+    "tanggal_lahir": "2007-04-29",
+    "jenis_kelamin": "L",
+    "nama_ibu": "R. REKSA AGUSTINA"
+  },
+  {
+    "nik": "6172027005800179",
+    "nama_lengkap": "DIPA NAPITUPULU",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "1980-05-30",
+    "jenis_kelamin": "P",
+    "nama_ibu": "ELUH NARPATI"
+  },
+  {
+    "nik": "6104015803920180",
+    "nama_lengkap": "T. VINO WAHYUDIN",
+    "tempat_lahir": "KETAPANG",
+    "tanggal_lahir": "1992-03-18",
+    "jenis_kelamin": "P",
+    "nama_ibu": "DODO MARBUN"
+  },
+  {
+    "nik": "6172026711860181",
+    "nama_lengkap": "DARIMIN USAMAH",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "1986-11-27",
+    "jenis_kelamin": "P",
+    "nama_ibu": "KANDA LATUPONO"
+  },
+  {
+    "nik": "6103016508660182",
+    "nama_lengkap": "ARGONO TAMBA",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "1966-08-25",
+    "jenis_kelamin": "P",
+    "nama_ibu": "NADIA MULYANI"
+  },
+  {
+    "nik": "6171016312700183",
+    "nama_lengkap": "R.A. SADINA YULIANTI",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1970-12-23",
+    "jenis_kelamin": "P",
+    "nama_ibu": "ERIK ISWAHYUDI"
+  },
+  {
+    "nik": "6172025504010184",
+    "nama_lengkap": "MARTANA HARYANTO",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "2001-04-15",
+    "jenis_kelamin": "P",
+    "nama_ibu": "FARHUNNISA ARDIANTO"
+  },
+  {
+    "nik": "6104015107020185",
+    "nama_lengkap": "RAINA YULIARTI",
+    "tempat_lahir": "KETAPANG",
+    "tanggal_lahir": "2002-07-11",
+    "jenis_kelamin": "P",
+    "nama_ibu": "JARWI RAJATA"
+  },
+  {
+    "nik": "6112012706810186",
+    "nama_lengkap": "TIMBUL PALASTRI",
+    "tempat_lahir": "KUBU RAYA",
+    "tanggal_lahir": "1981-06-27",
+    "jenis_kelamin": "L",
+    "nama_ibu": "KUNCARA USADA"
+  },
+  {
+    "nik": "6171046208780187",
+    "nama_lengkap": "KAYUN PRAKASA",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1978-08-22",
+    "jenis_kelamin": "P",
+    "nama_ibu": "YULIANA HABIBI"
+  },
+  {
+    "nik": "6105012207010188",
+    "nama_lengkap": "TGK. DARSIRAH NASYIAH",
+    "tempat_lahir": "SINTANG",
+    "tanggal_lahir": "2001-07-22",
+    "jenis_kelamin": "L",
+    "nama_ibu": "MALIKA IRAWAN"
+  },
+  {
+    "nik": "6106012407970189",
+    "nama_lengkap": "ANGGABAYA BUDIMAN",
+    "tempat_lahir": "PUTUSSIBAU",
+    "tanggal_lahir": "1997-07-24",
+    "jenis_kelamin": "L",
+    "nama_ibu": "KIANDRA PUSPITA"
+  },
+  {
+    "nik": "6107016508860190",
+    "nama_lengkap": "IRNANTO WULANDARI",
+    "tempat_lahir": "BENGKAYANG",
+    "tanggal_lahir": "1986-08-25",
+    "jenis_kelamin": "P",
+    "nama_ibu": "R. ELLA PRAKASA"
+  },
+  {
+    "nik": "6101010804030191",
+    "nama_lengkap": "KURNIA PANGESTU",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "2003-04-08",
+    "jenis_kelamin": "L",
+    "nama_ibu": "KGANDI WACANA"
+  },
+  {
+    "nik": "6172025212860192",
+    "nama_lengkap": "SEPTI YOLANDA",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "1986-12-12",
+    "jenis_kelamin": "P",
+    "nama_ibu": "JARWA ISWAHYUDI"
+  },
+  {
+    "nik": "6171036502810193",
+    "nama_lengkap": "GANGSAR HUTAGALUNG",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1981-02-25",
+    "jenis_kelamin": "P",
+    "nama_ibu": "UMI MUSTOFA"
+  },
+  {
+    "nik": "6171031903900194",
+    "nama_lengkap": "VICTORIA PRASASTA",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1990-03-19",
+    "jenis_kelamin": "L",
+    "nama_ibu": "R. SILVIA SINAGA"
+  },
+  {
+    "nik": "6101014307070195",
+    "nama_lengkap": "PIA LATUPONO",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "2007-07-03",
+    "jenis_kelamin": "P",
+    "nama_ibu": "ABYASA WIBOWO"
+  },
+  {
+    "nik": "6171025404930196",
+    "nama_lengkap": "NALAR MANDASARI",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1993-04-14",
+    "jenis_kelamin": "P",
+    "nama_ibu": "HARI WINARSIH"
+  },
+  {
+    "nik": "6104011904660197",
+    "nama_lengkap": "OLIVA TAMBA",
+    "tempat_lahir": "KETAPANG",
+    "tanggal_lahir": "1966-04-19",
+    "jenis_kelamin": "L",
+    "nama_ibu": "PAIMAN ZULAIKA"
+  },
+  {
+    "nik": "6105012905740198",
+    "nama_lengkap": "CUT SADINA RAMADAN",
+    "tempat_lahir": "SINTANG",
+    "tanggal_lahir": "1974-05-29",
+    "jenis_kelamin": "L",
+    "nama_ibu": "BAMBANG WALUYO"
+  },
+  {
+    "nik": "6171041701880199",
+    "nama_lengkap": "WARSA SIHOMBING",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1988-01-17",
+    "jenis_kelamin": "L",
+    "nama_ibu": "RATIH ZULAIKA"
+  },
+  {
+    "nik": "6106016010990200",
+    "nama_lengkap": "R. INA NASYIDAH",
+    "tempat_lahir": "PUTUSSIBAU",
+    "tanggal_lahir": "1999-10-20",
+    "jenis_kelamin": "P",
+    "nama_ibu": "ALAMBANA SIREGAR"
+  },
+  {
+    "nik": "6101015802710201",
+    "nama_lengkap": "ELLIS HARYANTI",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1971-02-18",
+    "jenis_kelamin": "P",
+    "nama_ibu": "DIMAZ WIDIASTUTI"
+  },
+  {
+    "nik": "6103016604810202",
+    "nama_lengkap": "UMI MANULLANG",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "1981-04-26",
+    "jenis_kelamin": "P",
+    "nama_ibu": "SALIMAH KUSWANDARI"
+  },
+  {
+    "nik": "6107016311880203",
+    "nama_lengkap": "BAGAS MAHENDRA",
+    "tempat_lahir": "BENGKAYANG",
+    "tanggal_lahir": "1988-11-23",
+    "jenis_kelamin": "P",
+    "nama_ibu": "LUWAR NURAINI"
+  },
+  {
+    "nik": "6107012710710204",
+    "nama_lengkap": "DALIMA WASITA",
+    "tempat_lahir": "BENGKAYANG",
+    "tanggal_lahir": "1971-10-27",
+    "jenis_kelamin": "L",
+    "nama_ibu": "AYU HANDAYANI"
+  },
+  {
+    "nik": "6171030909970205",
+    "nama_lengkap": "TGK. EKA WIBOWO",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1997-09-09",
+    "jenis_kelamin": "L",
+    "nama_ibu": "LUIS ARDIANTO"
+  },
+  {
+    "nik": "6103010710000206",
+    "nama_lengkap": "PUTI CINTA PRADANA",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "2000-10-07",
+    "jenis_kelamin": "L",
+    "nama_ibu": "MAIMUNAH HIDAYAT"
+  },
+  {
+    "nik": "6103012012000207",
+    "nama_lengkap": "MAIDA HANDAYANI",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "2000-12-20",
+    "jenis_kelamin": "L",
+    "nama_ibu": "YANCE SALAHUDIN"
+  },
+  {
+    "nik": "6112013007770208",
+    "nama_lengkap": "ULYA OKTAVIANI",
+    "tempat_lahir": "KUBU RAYA",
+    "tanggal_lahir": "1977-07-30",
+    "jenis_kelamin": "L",
+    "nama_ibu": "NADINE SIHOMBING"
+  },
+  {
+    "nik": "6112013103710209",
+    "nama_lengkap": "YULIANA NARPATI",
+    "tempat_lahir": "KUBU RAYA",
+    "tanggal_lahir": "1971-03-31",
+    "jenis_kelamin": "L",
+    "nama_ibu": "ANA PUTRA"
+  },
+  {
+    "nik": "6104016809700210",
+    "nama_lengkap": "NALAR SIHOMBING",
+    "tempat_lahir": "KETAPANG",
+    "tanggal_lahir": "1970-09-28",
+    "jenis_kelamin": "P",
+    "nama_ibu": "VANYA WASKITA"
+  },
+  {
+    "nik": "6106011505730211",
+    "nama_lengkap": "JANE MARBUN",
+    "tempat_lahir": "PUTUSSIBAU",
+    "tanggal_lahir": "1973-05-15",
+    "jenis_kelamin": "L",
+    "nama_ibu": "HARSANA MAHENDRA"
+  },
+  {
+    "nik": "6171031509980212",
+    "nama_lengkap": "SEPTI NASYIAH",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1998-09-15",
+    "jenis_kelamin": "L",
+    "nama_ibu": "FATHONAH SUSANTI"
+  },
+  {
+    "nik": "6103012707830213",
+    "nama_lengkap": "T. VIKTOR NAMAGA",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "1983-07-27",
+    "jenis_kelamin": "L",
+    "nama_ibu": "MARSITO SAPTONO"
+  },
+  {
+    "nik": "6101014512050214",
+    "nama_lengkap": "ZELAYA HARTATI",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "2005-12-05",
+    "jenis_kelamin": "P",
+    "nama_ibu": "CAYADI MELANI"
+  },
+  {
+    "nik": "6171042706780215",
+    "nama_lengkap": "ANI OKTAVIANI",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1978-06-27",
+    "jenis_kelamin": "L",
+    "nama_ibu": "R.A. IFA NARPATI"
+  },
+  {
+    "nik": "6101014111040216",
+    "nama_lengkap": "LAKSANA MAHENDRA",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "2004-11-01",
+    "jenis_kelamin": "P",
+    "nama_ibu": "SISKA MANDASARI"
+  },
+  {
+    "nik": "6103012111850217",
+    "nama_lengkap": "ASMUNI SURYATMI",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "1985-11-21",
+    "jenis_kelamin": "L",
+    "nama_ibu": "ANI RIYANTI"
+  },
+  {
+    "nik": "6172025512710218",
+    "nama_lengkap": "PUTRI SALAHUDIN",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "1971-12-15",
+    "jenis_kelamin": "P",
+    "nama_ibu": "DRG. GENTA USAMAH"
+  },
+  {
+    "nik": "6101012401970219",
+    "nama_lengkap": "IRMA WIDIASTUTI",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1997-01-24",
+    "jenis_kelamin": "L",
+    "nama_ibu": "TGK. RADIKA TAMPUBOLON"
+  },
+  {
+    "nik": "6171011402860220",
+    "nama_lengkap": "KARSA PRASETYA",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1986-02-14",
+    "jenis_kelamin": "L",
+    "nama_ibu": "PARAMITA ARYANI"
+  },
+  {
+    "nik": "6172023103690221",
+    "nama_lengkap": "SARAH UTAMA",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "1969-03-31",
+    "jenis_kelamin": "L",
+    "nama_ibu": "R.A. PUTRI PADMASARI"
+  },
+  {
+    "nik": "6171014110790222",
+    "nama_lengkap": "ZELAYA DABUKKE",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1979-10-01",
+    "jenis_kelamin": "P",
+    "nama_ibu": "DARYANI PRATAMA"
+  },
+  {
+    "nik": "6171043007870223",
+    "nama_lengkap": "JOKO SAFITRI",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1987-07-30",
+    "jenis_kelamin": "L",
+    "nama_ibu": "NABILA MANULLANG"
+  },
+  {
+    "nik": "6103012012830224",
+    "nama_lengkap": "OLIVA NAINGGOLAN",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "1983-12-20",
+    "jenis_kelamin": "L",
+    "nama_ibu": "ANA PALASTRI"
+  },
+  {
+    "nik": "6171035212730225",
+    "nama_lengkap": "BAKTIANTO LATUPONO",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1973-12-12",
+    "jenis_kelamin": "P",
+    "nama_ibu": "HASTA MAHESWARA"
+  },
+  {
+    "nik": "6103012901750226",
+    "nama_lengkap": "RAHAYU SITUMORANG",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "1975-01-29",
+    "jenis_kelamin": "L",
+    "nama_ibu": "KARIMAN UTAMI"
+  },
+  {
+    "nik": "6172025807740227",
+    "nama_lengkap": "GILDA SINAGA",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "1974-07-18",
+    "jenis_kelamin": "P",
+    "nama_ibu": "ADE KUSWOYO"
+  },
+  {
+    "nik": "6105011401890228",
+    "nama_lengkap": "PRABOWO SIREGAR",
+    "tempat_lahir": "SINTANG",
+    "tanggal_lahir": "1989-01-14",
+    "jenis_kelamin": "L",
+    "nama_ibu": "CAKRAWANGSA HARYANTI"
+  },
+  {
+    "nik": "6172025008850229",
+    "nama_lengkap": "MARGANA KURNIAWAN",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "1985-08-10",
+    "jenis_kelamin": "P",
+    "nama_ibu": "R.A. WIRDA PUSPASARI"
+  },
+  {
+    "nik": "6103010611780230",
+    "nama_lengkap": "RINA NAJMUDIN",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "1978-11-06",
+    "jenis_kelamin": "L",
+    "nama_ibu": "BAKIANTO SITUMORANG"
+  },
+  {
+    "nik": "6101015312060231",
+    "nama_lengkap": "CAKRAWALA HANDAYANI",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "2006-12-13",
+    "jenis_kelamin": "P",
+    "nama_ibu": "ZULAIKHA JANUAR"
+  },
+  {
+    "nik": "6171045202690232",
+    "nama_lengkap": "KINDRA MUSTOFA",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1969-02-12",
+    "jenis_kelamin": "P",
+    "nama_ibu": "AJIMAT HARIYAH"
+  },
+  {
+    "nik": "6171021403700233",
+    "nama_lengkap": "BELLA HANDAYANI",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1970-03-14",
+    "jenis_kelamin": "L",
+    "nama_ibu": "ALMIRA HASSANAH"
+  },
+  {
+    "nik": "6103016401970234",
+    "nama_lengkap": "KAMARIA JANUAR",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "1997-01-24",
+    "jenis_kelamin": "P",
+    "nama_ibu": "HASIM NAJMUDIN"
+  },
+  {
+    "nik": "6171030203700235",
+    "nama_lengkap": "SUCI HIDAYAT",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1970-03-02",
+    "jenis_kelamin": "L",
+    "nama_ibu": "TANIA PALASTRI"
+  },
+  {
+    "nik": "6105010410930236",
+    "nama_lengkap": "SUTAN IRWAN KURNIAWAN",
+    "tempat_lahir": "SINTANG",
+    "tanggal_lahir": "1993-10-04",
+    "jenis_kelamin": "L",
+    "nama_ibu": "ELLA ANGGRIAWAN"
+  },
+  {
+    "nik": "6105010805050237",
+    "nama_lengkap": "R. RAHMI SUDIATI",
+    "tempat_lahir": "SINTANG",
+    "tanggal_lahir": "2005-05-08",
+    "jenis_kelamin": "L",
+    "nama_ibu": "VICKY FUJIATI"
+  },
+  {
+    "nik": "6171031407890238",
+    "nama_lengkap": "R. MARSITO PRASETYO",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1989-07-14",
+    "jenis_kelamin": "L",
+    "nama_ibu": "R. HENDRA USADA"
+  },
+  {
+    "nik": "6106015811770239",
+    "nama_lengkap": "HANI SIMANJUNTAK",
+    "tempat_lahir": "PUTUSSIBAU",
+    "tanggal_lahir": "1977-11-18",
+    "jenis_kelamin": "P",
+    "nama_ibu": "ZAMIRA SUSANTI"
+  },
+  {
+    "nik": "6171015311820240",
+    "nama_lengkap": "IRA PRADIPTA",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1982-11-13",
+    "jenis_kelamin": "P",
+    "nama_ibu": "R.M. KARSANA ANDRIANI"
+  },
+  {
+    "nik": "6104015605880241",
+    "nama_lengkap": "AMI PUSPITA",
+    "tempat_lahir": "KETAPANG",
+    "tanggal_lahir": "1988-05-16",
+    "jenis_kelamin": "P",
+    "nama_ibu": "TGK. PARAMITA HARYANTI"
+  },
+  {
+    "nik": "6172025409020242",
+    "nama_lengkap": "LARAS RAJATA",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "2002-09-14",
+    "jenis_kelamin": "P",
+    "nama_ibu": "NUGRAHA RAHAYU"
+  },
+  {
+    "nik": "6171025103710243",
+    "nama_lengkap": "ELISA TAMBA",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1971-03-11",
+    "jenis_kelamin": "P",
+    "nama_ibu": "IRA SAPTONO"
+  },
+  {
+    "nik": "6171040802900244",
+    "nama_lengkap": "TEDDY SUDIATI",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1990-02-08",
+    "jenis_kelamin": "L",
+    "nama_ibu": "ABYASA NAPITUPULU"
+  },
+  {
+    "nik": "6105015606850245",
+    "nama_lengkap": "JESSICA SIMANJUNTAK",
+    "tempat_lahir": "SINTANG",
+    "tanggal_lahir": "1985-06-16",
+    "jenis_kelamin": "P",
+    "nama_ibu": "SUCI MAHESWARA"
+  },
+  {
+    "nik": "6106010210060246",
+    "nama_lengkap": "SEPTI ANGGRAINI",
+    "tempat_lahir": "PUTUSSIBAU",
+    "tanggal_lahir": "2006-10-02",
+    "jenis_kelamin": "L",
+    "nama_ibu": "RACHEL WALUYO"
+  },
+  {
+    "nik": "6112015211980247",
+    "nama_lengkap": "BALAMANTRI WAHYUDIN",
+    "tempat_lahir": "KUBU RAYA",
+    "tanggal_lahir": "1998-11-12",
+    "jenis_kelamin": "P",
+    "nama_ibu": "JABAL PADMASARI"
+  },
+  {
+    "nik": "6104010509850248",
+    "nama_lengkap": "DRG. KANI BUDIMAN",
+    "tempat_lahir": "KETAPANG",
+    "tanggal_lahir": "1985-09-05",
+    "jenis_kelamin": "L",
+    "nama_ibu": "TGK. HARSANA TAMPUBOLON"
+  },
+  {
+    "nik": "6101014107890249",
+    "nama_lengkap": "DRG. ADIKARA TARIHORAN",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1989-07-01",
+    "jenis_kelamin": "P",
+    "nama_ibu": "AURORA SUARTINI"
+  },
+  {
+    "nik": "6112013006010250",
+    "nama_lengkap": "SAKA SIHOMBING",
+    "tempat_lahir": "KUBU RAYA",
+    "tanggal_lahir": "2001-06-30",
+    "jenis_kelamin": "L",
+    "nama_ibu": "PUTU HABIBI"
+  },
+  {
+    "nik": "6171024209660251",
+    "nama_lengkap": "PRASETYA SITOMPUL",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1966-09-02",
+    "jenis_kelamin": "P",
+    "nama_ibu": "HANA WINARNO"
+  },
+  {
+    "nik": "6101012502680252",
+    "nama_lengkap": "ZELAYA RAJASA",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1968-02-25",
+    "jenis_kelamin": "L",
+    "nama_ibu": "DANANG PRATAMA"
+  },
+  {
+    "nik": "6171026604900253",
+    "nama_lengkap": "BAHUWARNA PRADANA",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1990-04-26",
+    "jenis_kelamin": "P",
+    "nama_ibu": "ASIRWANDA UTAMA"
+  },
+  {
+    "nik": "6103014611000254",
+    "nama_lengkap": "PUPUT HASANAH",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "2000-11-06",
+    "jenis_kelamin": "P",
+    "nama_ibu": "LUWAR NASYIAH"
+  },
+  {
+    "nik": "6104014707920255",
+    "nama_lengkap": "LASMANTO HABIBI",
+    "tempat_lahir": "KETAPANG",
+    "tanggal_lahir": "1992-07-07",
+    "jenis_kelamin": "P",
+    "nama_ibu": "BALANGGA ANDRIANI"
+  },
+  {
+    "nik": "6172021411710256",
+    "nama_lengkap": "BAMBANG HIDAYAT",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "1971-11-14",
+    "jenis_kelamin": "L",
+    "nama_ibu": "PUTU HIDAYANTO"
+  },
+  {
+    "nik": "6171021203660257",
+    "nama_lengkap": "DRG. ANI MANDALA",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1966-03-12",
+    "jenis_kelamin": "L",
+    "nama_ibu": "ZAHRA PURWANTI"
+  },
+  {
+    "nik": "6171035402690258",
+    "nama_lengkap": "AISYAH SUWARNO",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1969-02-14",
+    "jenis_kelamin": "P",
+    "nama_ibu": "PUTI WASTUTI"
+  },
+  {
+    "nik": "6171016610650259",
+    "nama_lengkap": "FITRIANI HABIBI",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1965-10-26",
+    "jenis_kelamin": "P",
+    "nama_ibu": "EKA SANTOSO"
+  },
+  {
+    "nik": "6107010510980260",
+    "nama_lengkap": "WADI NASYIAH",
+    "tempat_lahir": "BENGKAYANG",
+    "tanggal_lahir": "1998-10-05",
+    "jenis_kelamin": "L",
+    "nama_ibu": "DRG. TINA HARDIANSYAH"
+  },
+  {
+    "nik": "6172020911970261",
+    "nama_lengkap": "JAEMAN PERTIWI",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "1997-11-09",
+    "jenis_kelamin": "L",
+    "nama_ibu": "YUNI KUSWANDARI"
+  },
+  {
+    "nik": "6104011010780262",
+    "nama_lengkap": "SISKA USADA",
+    "tempat_lahir": "KETAPANG",
+    "tanggal_lahir": "1978-10-10",
+    "jenis_kelamin": "L",
+    "nama_ibu": "PURWANTO ADRIANSYAH"
+  },
+  {
+    "nik": "6106011606790263",
+    "nama_lengkap": "VICTORIA KUSWOYO",
+    "tempat_lahir": "PUTUSSIBAU",
+    "tanggal_lahir": "1979-06-16",
+    "jenis_kelamin": "L",
+    "nama_ibu": "R.M. IRFAN NABABAN"
+  },
+  {
+    "nik": "6171046212950264",
+    "nama_lengkap": "MALIKA NOVITASARI",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1995-12-22",
+    "jenis_kelamin": "P",
+    "nama_ibu": "DANANG SINAGA"
+  },
+  {
+    "nik": "6101015209750265",
+    "nama_lengkap": "PRABOWO SIHOMBING",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1975-09-12",
+    "jenis_kelamin": "P",
+    "nama_ibu": "TIMBUL JAILANI"
+  },
+  {
+    "nik": "6171015610830266",
+    "nama_lengkap": "JAKA WINARNO",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1983-10-16",
+    "jenis_kelamin": "P",
+    "nama_ibu": "GATRA WIJAYA"
+  },
+  {
+    "nik": "6107014703760267",
+    "nama_lengkap": "SIDIQ ANGGRIAWAN",
+    "tempat_lahir": "BENGKAYANG",
+    "tanggal_lahir": "1976-03-07",
+    "jenis_kelamin": "P",
+    "nama_ibu": "RATIH WINARSIH"
+  },
+  {
+    "nik": "6171040209840268",
+    "nama_lengkap": "ENTENG PUSPASARI",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1984-09-02",
+    "jenis_kelamin": "L",
+    "nama_ibu": "DAGEL SIREGAR"
+  },
+  {
+    "nik": "6104012405910269",
+    "nama_lengkap": "CORNELIA SIHOMBING",
+    "tempat_lahir": "KETAPANG",
+    "tanggal_lahir": "1991-05-24",
+    "jenis_kelamin": "L",
+    "nama_ibu": "BALAPATI PALASTRI"
+  },
+  {
+    "nik": "6101016908860270",
+    "nama_lengkap": "MUHAMMAD PRASETYO",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1986-08-29",
+    "jenis_kelamin": "P",
+    "nama_ibu": "PUTI TAMPUBOLON"
+  },
+  {
+    "nik": "6171042005870271",
+    "nama_lengkap": "KTEDI MANDALA",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1987-05-20",
+    "jenis_kelamin": "L",
+    "nama_ibu": "DAGEL PUSPASARI"
+  },
+  {
+    "nik": "6171014410970272",
+    "nama_lengkap": "SABRINA LAZUARDI",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1997-10-04",
+    "jenis_kelamin": "P",
+    "nama_ibu": "HAFSHAH RAHMAWATI"
+  },
+  {
+    "nik": "6171035203000273",
+    "nama_lengkap": "JARWI TARIHORAN",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "2000-03-12",
+    "jenis_kelamin": "P",
+    "nama_ibu": "PRABAWA NUGROHO"
+  },
+  {
+    "nik": "6101016510750274",
+    "nama_lengkap": "NABILA HARYANTO",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1975-10-25",
+    "jenis_kelamin": "P",
+    "nama_ibu": "LEGAWA MANSUR"
+  },
+  {
+    "nik": "6105016812760275",
+    "nama_lengkap": "WIRDA NASYIDAH",
+    "tempat_lahir": "SINTANG",
+    "tanggal_lahir": "1976-12-28",
+    "jenis_kelamin": "P",
+    "nama_ibu": "KALA SITUMORANG"
+  },
+  {
+    "nik": "6107010911800276",
+    "nama_lengkap": "R.A. TANTRI SAEFULLAH",
+    "tempat_lahir": "BENGKAYANG",
+    "tanggal_lahir": "1980-11-09",
+    "jenis_kelamin": "L",
+    "nama_ibu": "VIMAN FIRMANSYAH"
+  },
+  {
+    "nik": "6101010410070277",
+    "nama_lengkap": "EMBUH HASANAH",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "2007-10-04",
+    "jenis_kelamin": "L",
+    "nama_ibu": "WIDYA JAILANI"
+  },
+  {
+    "nik": "6172023103900278",
+    "nama_lengkap": "GAIMAN MAHESWARA",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "1990-03-31",
+    "jenis_kelamin": "L",
+    "nama_ibu": "SHANIA AGUSTINA"
+  },
+  {
+    "nik": "6171022504910279",
+    "nama_lengkap": "JATMIKO SIHOTANG",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1991-04-25",
+    "jenis_kelamin": "L",
+    "nama_ibu": "IFA MUSTOFA"
+  },
+  {
+    "nik": "6105010707850280",
+    "nama_lengkap": "ZAHRA HARDIANSYAH",
+    "tempat_lahir": "SINTANG",
+    "tanggal_lahir": "1985-07-07",
+    "jenis_kelamin": "L",
+    "nama_ibu": "USYI FUJIATI"
+  },
+  {
+    "nik": "6171021812000281",
+    "nama_lengkap": "TAUFIK PANGESTU",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "2000-12-18",
+    "jenis_kelamin": "L",
+    "nama_ibu": "DAMAR NAMAGA"
+  },
+  {
+    "nik": "6171016612820282",
+    "nama_lengkap": "GALIH PANGESTU",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1982-12-26",
+    "jenis_kelamin": "P",
+    "nama_ibu": "LUIS SIMANJUNTAK"
+  },
+  {
+    "nik": "6171012710730283",
+    "nama_lengkap": "DONO MANDASARI",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1973-10-27",
+    "jenis_kelamin": "L",
+    "nama_ibu": "MAHMUD SITORUS"
+  },
+  {
+    "nik": "6171036109980284",
+    "nama_lengkap": "LATIF PRASETYA",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1998-09-21",
+    "jenis_kelamin": "P",
+    "nama_ibu": "GATOT WASTUTI"
+  },
+  {
+    "nik": "6172024112050285",
+    "nama_lengkap": "SILVIA LESTARI",
+    "tempat_lahir": "SINGKAWANG",
+    "tanggal_lahir": "2005-12-01",
+    "jenis_kelamin": "P",
+    "nama_ibu": "MARIA HALIM"
+  },
+  {
+    "nik": "6171031506760286",
+    "nama_lengkap": "FARAH NAMAGA",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1976-06-15",
+    "jenis_kelamin": "L",
+    "nama_ibu": "KARNA SITUMORANG"
+  },
+  {
+    "nik": "6106012110740287",
+    "nama_lengkap": "KAWAYA HUTAPEA",
+    "tempat_lahir": "PUTUSSIBAU",
+    "tanggal_lahir": "1974-10-21",
+    "jenis_kelamin": "L",
+    "nama_ibu": "NADIA ZULAIKA"
+  },
+  {
+    "nik": "6104010605050288",
+    "nama_lengkap": "MARGANA RAHIMAH",
+    "tempat_lahir": "KETAPANG",
+    "tanggal_lahir": "2005-05-06",
+    "jenis_kelamin": "L",
+    "nama_ibu": "JARWI MAULANA"
+  },
+  {
+    "nik": "6106011512800289",
+    "nama_lengkap": "NABILA WASKITA",
+    "tempat_lahir": "PUTUSSIBAU",
+    "tanggal_lahir": "1980-12-15",
+    "jenis_kelamin": "L",
+    "nama_ibu": "SEPTI TAMBA"
+  },
+  {
+    "nik": "6101016109020290",
+    "nama_lengkap": "DEVI PRASASTA",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "2002-09-21",
+    "jenis_kelamin": "P",
+    "nama_ibu": "GENTA YULIARTI"
+  },
+  {
+    "nik": "6171040612070291",
+    "nama_lengkap": "ESTIAWAN PRABOWO",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "2007-12-06",
+    "jenis_kelamin": "L",
+    "nama_ibu": "SILVIA ANGGRIAWAN"
+  },
+  {
+    "nik": "6112015002670292",
+    "nama_lengkap": "ARIS NURAINI",
+    "tempat_lahir": "KUBU RAYA",
+    "tanggal_lahir": "1967-02-10",
+    "jenis_kelamin": "P",
+    "nama_ibu": "KAMARIA NATSIR"
+  },
+  {
+    "nik": "6103012107720293",
+    "nama_lengkap": "WANI YUNIAR",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "1972-07-21",
+    "jenis_kelamin": "L",
+    "nama_ibu": "RAHMAN NAPITUPULU"
+  },
+  {
+    "nik": "6171041007770294",
+    "nama_lengkap": "RAHMI SIHOMBING",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1977-07-10",
+    "jenis_kelamin": "L",
+    "nama_ibu": "UMI ASTUTI"
+  },
+  {
+    "nik": "6107011411770295",
+    "nama_lengkap": "LINTANG FUJIATI",
+    "tempat_lahir": "BENGKAYANG",
+    "tanggal_lahir": "1977-11-14",
+    "jenis_kelamin": "L",
+    "nama_ibu": "DALIONO IRAWAN"
+  },
+  {
+    "nik": "6112012302860296",
+    "nama_lengkap": "KEISHA UWAIS",
+    "tempat_lahir": "KUBU RAYA",
+    "tanggal_lahir": "1986-02-23",
+    "jenis_kelamin": "L",
+    "nama_ibu": "R.A. RACHEL PALASTRI"
+  },
+  {
+    "nik": "6106012209040297",
+    "nama_lengkap": "HANI SIMANJUNTAK",
+    "tempat_lahir": "PUTUSSIBAU",
+    "tanggal_lahir": "2004-09-22",
+    "jenis_kelamin": "L",
+    "nama_ibu": "HALIMA SITOMPUL"
+  },
+  {
+    "nik": "6103012307890298",
+    "nama_lengkap": "SABRI NABABAN",
+    "tempat_lahir": "SANGGAU",
+    "tanggal_lahir": "1989-07-23",
+    "jenis_kelamin": "L",
+    "nama_ibu": "HASNA NASHIRUDDIN"
+  },
+  {
+    "nik": "6171012103870299",
+    "nama_lengkap": "ELMA PRASETYA",
+    "tempat_lahir": "PONTIANAK",
+    "tanggal_lahir": "1987-03-21",
+    "jenis_kelamin": "L",
+    "nama_ibu": "VICKY PRASETYO"
+  },
+  {
+    "nik": "6101017003750300",
+    "nama_lengkap": "DRG. NADIA HASANAH",
+    "tempat_lahir": "SAMBAS",
+    "tanggal_lahir": "1975-03-30",
+    "jenis_kelamin": "P",
+    "nama_ibu": "WARSITA SAEFULLAH"
+  }
+]
