@@ -5,7 +5,6 @@ import bcrypt
 from app.database import Base, SessionLocal, engine
 from app.models import Employee, Resident, User
 
-
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 

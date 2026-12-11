@@ -5,17 +5,16 @@ from fastapi import Depends, FastAPI, HTTPException, Request, status
 from fastapi.responses import JSONResponse
 from sqlalchemy.orm import Session
 
-from app.auth import create_access_token, require_ability
+from app.auth import create_db_token, get_current_token, require_ability
 from app.database import Base, engine, get_db
-from app.models import AuditLog, Employee, Resident, User
+from app.models import ApiToken, AuditLog, Employee, Resident, User
 from app.schemas import LoginRequest, VerifikasiDukcapilRequest
 
-
-# Pastikan tabel dibuat saat aplikasi pertama kali dijalankan
 Base.metadata.create_all(bind=engine)
 
 app = FastAPI(
-    title="Mock API Bank Kalbar (Python + MySQL + JWT)",
+    title="Mock API Bank Kalbar (Python + MySQL + Database Bearer Token)",
+    description="Mock API Dukcapil & Kepegawaian dengan autentikasi Database Bearer Token (SHA-256)",
     version="1.0.0",
 )
 
@@ -24,8 +23,16 @@ def normalize_name(text: str) -> str:
     return " ".join(text.strip().split()).upper()
 
 
-def log_audit(db: Session, email: str | None, request: Request, status_code: int, note: str):
+def log_audit(
+    db: Session,
+    token_id: int | None,
+    email: str | None,
+    request: Request,
+    status_code: int,
+    note: str,
+):
     entry = AuditLog(
+        token_id=token_id,
         user_email=email,
         endpoint=request.url.path,
         method=request.method,
@@ -55,25 +62,34 @@ async def simulate_fault_if_needed(identifier: str, service_name: str):
 
 @app.get("/api/version")
 def get_version():
-    return {"framework": "FastAPI (Python)", "database": "MySQL", "auth": "JWT HS256"}
+    return {
+        "framework": "FastAPI (Python)",
+        "database": "MySQL",
+        "auth": "Database Bearer Token (SHA-256)",
+    }
 
 
-# 1. Login -> Cek password bcrypt di MySQL & keluarkan JWT 5 menit
+# 1. Login -> Simpan SHA-256 token ke tabel api_tokens & kembalikan plain token
 @app.post("/api/login")
 def login(payload: LoginRequest, request: Request, db: Session = Depends(get_db)):
     email = payload.email.strip().lower()
     user = db.query(User).filter(User.email == email).first()
 
     if not user or not bcrypt.checkpw(payload.password.encode("utf-8"), user.password.encode("utf-8")):
-        log_audit(db, email, request, 401, "Login gagal: email/password salah")
+        log_audit(db, None, email, request, 401, "Login gagal: email/password salah")
         raise HTTPException(
             status_code=status.HTTP_401_UNAUTHORIZED,
             detail="Email atau password salah.",
         )
 
     abilities = json.loads(user.abilities)
-    token_data = create_access_token(email=user.email, abilities=abilities)
-    log_audit(db, user.email, request, 200, "Login berhasil (JWT diterbitkan)")
+    token_data = create_db_token(
+        db=db,
+        user=user,
+        device_name=payload.device_name,
+        abilities=abilities,
+    )
+    log_audit(db, None, user.email, request, 200, "Login berhasil (DB Bearer Token diterbitkan)")
 
     return {
         "message": "Login berhasil.",
@@ -83,23 +99,40 @@ def login(payload: LoginRequest, request: Request, db: Session = Depends(get_db)
     }
 
 
-# 2. Verifikasi Dukcapil (Query... ke tabel residents MySQL)
+# 2. Logout -> Cabut (hapus) token aktif dari database
+@app.post("/api/logout")
+def logout(
+    request: Request,
+    db: Session = Depends(get_db),
+    token_context: dict = Depends(get_current_token),
+):
+    token_id = token_context.get("token_id")
+    db.query(ApiToken).filter(ApiToken.id == token_id).delete()
+    db.commit()
+
+    log_audit(db, token_id, token_context.get("sub"), request, 200, f"Logout: Token ID {token_id} dicabut")
+    return {"message": "Logout berhasil. Token telah dinonaktifkan."}
+
+
+# 3. Verifikasi Dukcapil (POST)
 @app.post("/api/dukcapil/verifikasi")
 async def verifikasi_dukcapil(
     payload: VerifikasiDukcapilRequest,
     request: Request,
     db: Session = Depends(get_db),
-    token_payload: dict = Depends(require_ability("dukcapil:verify")),
+    token_context: dict = Depends(require_ability("dukcapil:verify")),
 ):
-    user_email = token_payload.get("sub")
+    token_id = token_context.get("token_id")
+    user_email = token_context.get("sub")
+
     fault_res = await simulate_fault_if_needed(payload.nik, "Dukcapil")
     if fault_res:
-        log_audit(db, user_email, request, fault_res.status_code, f"Simulasi fault NIK {payload.nik}")
+        log_audit(db, token_id, user_email, request, fault_res.status_code, f"Simulasi fault NIK {payload.nik}")
         return fault_res
 
     resident = db.query(Resident).filter(Resident.nik == payload.nik).first()
     if not resident:
-        log_audit(db, user_email, request, 200, f"NIK {payload.nik} tidak ditemukan")
+        log_audit(db, token_id, user_email, request, 200, f"NIK {payload.nik} tidak ditemukan")
         return {"nik_ditemukan": False, "status": "NIK_TIDAK_DITEMUKAN"}
 
     nama_ok = normalize_name(payload.nama_lengkap) == normalize_name(resident.nama_lengkap)
@@ -109,7 +142,7 @@ async def verifikasi_dukcapil(
     match_count = sum([nama_ok, tgl_ok, ibu_ok])
     hasil_status = "COCOK" if match_count == 3 else ("SEBAGIAN_COCOK" if match_count in (1, 2) else "TIDAK_COCOK")
 
-    log_audit(db, user_email, request, 200, f"Verifikasi NIK {payload.nik} -> {hasil_status}")
+    log_audit(db, token_id, user_email, request, 200, f"Verifikasi NIK {payload.nik} -> {hasil_status}")
     return {
         "nik_ditemukan": True,
         "hasil": {
@@ -121,15 +154,17 @@ async def verifikasi_dukcapil(
     }
 
 
-# 3. Lookup Penduduk by NIK (Query ke tabel residents MySQL)
+# 4. Lookup Penduduk by NIK (GET)
 @app.get("/api/dukcapil/penduduk/{nik}")
 async def get_penduduk_by_nik(
     nik: str,
     request: Request,
     db: Session = Depends(get_db),
-    token_payload: dict = Depends(require_ability("dukcapil:read")),
+    token_context: dict = Depends(require_ability("dukcapil:read")),
 ):
-    user_email = token_payload.get("sub")
+    token_id = token_context.get("token_id")
+    user_email = token_context.get("sub")
+
     nik_clean = nik.strip()
     if len(nik_clean) != 16 or not nik_clean.isdigit():
         raise HTTPException(
@@ -143,10 +178,10 @@ async def get_penduduk_by_nik(
 
     resident = db.query(Resident).filter(Resident.nik == nik_clean).first()
     if not resident:
-        log_audit(db, user_email, request, 404, f"Lookup NIK {nik_clean} tidak ditemukan")
+        log_audit(db, token_id, user_email, request, 404, f"Lookup NIK {nik_clean} tidak ditemukan")
         raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Data penduduk tidak ditemukan.")
 
-    log_audit(db, user_email, request, 200, f"Lookup NIK {nik_clean} ditemukan")
+    log_audit(db, token_id, user_email, request, 200, f"Lookup NIK {nik_clean} ditemukan")
     return {
         "ditemukan": True,
         "nik": resident.nik,
@@ -158,15 +193,22 @@ async def get_penduduk_by_nik(
     }
 
 
-# 4. Daftar Semua Pegawai (Query ke tabel employees MySQL)
+# 5. Daftar Semua Pegawai (GET)
 @app.get("/api/kepegawaian/pegawai")
 def get_all_pegawai(
     request: Request,
     db: Session = Depends(get_db),
-    token_payload: dict = Depends(require_ability("kepegawaian:read")),
+    token_context: dict = Depends(require_ability("kepegawaian:read")),
 ):
     employees = db.query(Employee).all()
-    log_audit(db, token_payload.get("sub"), request, 200, f"Ambil semua pegawai ({len(employees)})")
+    log_audit(
+        db,
+        token_context.get("token_id"),
+        token_context.get("sub"),
+        request,
+        200,
+        f"Ambil semua pegawai ({len(employees)})",
+    )
     return {
         "total": len(employees),
         "data": [
@@ -185,15 +227,17 @@ def get_all_pegawai(
     }
 
 
-# 5. Detail Pegawai by NIP (Query ke tabel employees MySQL)
+# 6. Detail Pegawai by NIP (GET)
 @app.get("/api/kepegawaian/pegawai/{nip}")
 async def get_pegawai_by_nip(
     nip: str,
     request: Request,
     db: Session = Depends(get_db),
-    token_payload: dict = Depends(require_ability("kepegawaian:read")),
+    token_context: dict = Depends(require_ability("kepegawaian:read")),
 ):
-    user_email = token_payload.get("sub")
+    token_id = token_context.get("token_id")
+    user_email = token_context.get("sub")
+
     nip_clean = nip.strip()
     fault_res = await simulate_fault_if_needed(nip_clean, "kepegawaian")
     if fault_res:
@@ -201,10 +245,10 @@ async def get_pegawai_by_nip(
 
     emp = db.query(Employee).filter(Employee.nip == nip_clean).first()
     if not emp:
-        log_audit(db, user_email, request, 404, f"Lookup NIP {nip_clean} tidak ditemukan")
+        log_audit(db, token_id, user_email, request, 404, f"Lookup NIP {nip_clean} tidak ditemukan")
         raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Pegawai tidak ditemukan.")
 
-    log_audit(db, user_email, request, 200, f"Lookup NIP {nip_clean} ditemukan")
+    log_audit(db, token_id, user_email, request, 200, f"Lookup NIP {nip_clean} ditemukan")
     return {
         "ditemukan": True,
         "nip": emp.nip,
